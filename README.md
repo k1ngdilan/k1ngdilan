@@ -195,3 +195,35 @@ JavaScript · PHP · CSS · MySQL
 <sub>© 2026 KING DYLAN | BUILDING THE FUTURE</sub>
 
 </div>
+
+<!-- SOCIAL MEDIA & CONTACT -->
+
+<h2 align="center">SOCIAL MEDIA & CONTACT</h2>
+
+<div align="center">
+
+<a href="https://www.instagram.com/k1ng.gz/" target="_blank">
+  <img src="https://img.shields.io/badge/INSTAGRAM-K1NG.GZ-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
+</a>
+
+<a href="mailto:k1ngdilannnn@gmail.com">
+  <img src="https://img.shields.io/badge/EMAIL-CONTACT%20ME-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+</div>
+
+<!-- SOCIAL MEDIA & CONTACT -->
+
+<h2 align="center">SOCIAL MEDIA & CONTACT</h2>
+
+<div align="center">
+
+<a href="https://www.instagram.com/k1ng.gz/" target="_blank">
+  <img src="https://img.shields.io/badge/INSTAGRAM-K1NG.GZ-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
+</a>
+
+<a href="mailto:k1ngdilannnn@gmail.com">
+  <img src="https://img.shields.io/badge/EMAIL-CONTACT%20ME-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+</div>
