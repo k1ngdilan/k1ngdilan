@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<h1> KING DYLAN</h1>
+<h1>  DYLAN</h1>
 
 <h3>FULL-STACK DEVELOPER | AI & DIGITAL INNOVATION</h3>
 
