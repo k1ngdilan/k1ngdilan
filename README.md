@@ -212,18 +212,165 @@ JavaScript · PHP · CSS · MySQL
 
 </div>
 
-<!-- SOCIAL MEDIA & CONTACT -->
 
-<h2 align="center">SOCIAL MEDIA & CONTACT</h2>
+---
+
+<h2 align="center">PROJECT SHOWCASE</h2>
+
+<table width="100%">
+<tr>
+<td width="50%" align="center">
+
+<h3>CLOUD AI</h3>
+
+<img src="https://img.shields.io/badge/ARTIFICIAL-INTELLIGENCE-8A2BE2?style=for-the-badge"/>
+
+<p>
+An AI-powered digital platform focused on intelligent
+tools and modern technology.
+</p>
+
+<img src="https://skillicons.dev/icons?i=js,ts,php,css"/>
+
+<p>
+AI Assistant • Image Generation • CLOUD CODE
+</p>
+
+<a href="https://github.com/k1ngdilan/cloud-ai">
+<img src="https://img.shields.io/badge/VIEW%20SOURCE-181717?style=for-the-badge&logo=github"/>
+</a>
+
+</td>
+
+<td width="50%" align="center">
+
+<h3>NEWMV+</h3>
+
+<img src="https://img.shields.io/badge/MOVIE-DISCOVERY-DC143C?style=for-the-badge"/>
+
+<p>
+A modern movie discovery website with a
+cinematic interface.
+</p>
+
+<img src="https://skillicons.dev/icons?i=html,css,js,php,mysql"/>
+
+<p>
+Movie Search • Categories • User Profiles
+</p>
+
+<a href="https://github.com/k1ngdilan">
+<img src="https://img.shields.io/badge/GITHUB%20PROFILE-181717?style=for-the-badge&logo=github"/>
+</a>
+
+</td>
+</tr>
+</table>
+
+---
+
+<h2 align="center">TECHNOLOGY STACK</h2>
 
 <div align="center">
 
-<a href="https://www.instagram.com/k1ng.gz/" target="_blank">
-  <img src="https://img.shields.io/badge/INSTAGRAM-K1NG.GZ-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,php,c,git,github,nodejs,mysql,docker,linux"/>
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
+<img src="https://img.shields.io/badge/JAVASCRIPT-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
+<img src="https://img.shields.io/badge/TYPESCRIPT-3178C6?style=for-the-badge&logo=typescript&logoColor=white"/>
+<img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white"/>
+
+</div>
+
+---
+
+<h2 align="center">GITHUB CONTRIBUTION ACTIVITY</h2>
+
+<div align="center">
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=k1ngdilan&theme=redical&hide_border=true&area=true"/>
+
+</div>
+
+---
+
+<h2 align="center">DEVELOPER JOURNEY</h2>
+
+<div align="center">
+
+<table>
+<tr>
+<th>FIELD</th>
+<th>FOCUS</th>
+</tr>
+<tr>
+<td>Artificial Intelligence</td>
+<td>AI-powered applications</td>
+</tr>
+<tr>
+<td>Web Development</td>
+<td>Modern websites</td>
+</tr>
+<tr>
+<td>Movie Platforms</td>
+<td>Movie discovery experiences</td>
+</tr>
+<tr>
+<td>Software Engineering</td>
+<td>Application development</td>
+</tr>
+</table>
+
+</div>
+
+---
+
+<h2 align="center">GITHUB STATISTICS</h2>
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=k1ngdilan&show_icons=true&theme=radical&hide_border=true"/>
+
+<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=k1ngdilan&theme=radical&hide_border=true"/>
+
+<br/>
+
+<img width="60%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=k1ngdilan&layout=compact&theme=radical&hide_border=true"/>
+
+</div>
+
+---
+
+<h2 align="center">CONNECT WITH ME</h2>
+
+<div align="center">
+
+<a href="https://github.com/k1ngdilan">
+<img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<a href="https://www.instagram.com/k1ng.gz/">
+<img src="https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
 </a>
 
 <a href="mailto:k1ngdilannnn@gmail.com">
-  <img src="https://img.shields.io/badge/EMAIL-CONTACT%20ME-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+<img src="https://img.shields.io/badge/EMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
 </div>
+
+---
+
+<div align="center">
+
+<img src="https://komarev.com/ghpvc/?username=k1ngdilan&label=PROFILE+VISITORS&color=DC143C&style=for-the-badge"/>
+
+<br/><br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=DC143C&center=true&vCenter=true&width=550&lines=KING+DYLAN;AI+DEVELOPMENT;MOVIE+PLATFORM+DEVELOPMENT"/>
+
+</div>
+
